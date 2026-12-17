@@ -1,0 +1,1 @@
+{"description":"Writes one funny line from a pillow defending itself for making its owner late.","license":"MIT","name":"pillow-alibi-one-funny-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
